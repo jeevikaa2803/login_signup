@@ -10,7 +10,7 @@ const app=express();
 
 //middleware setup
 app.use(cors({
-    origin:'http://localhost:5173',
+    origin:'https://login-signup-psi-five.vercel.app',
     credentials:true,
     methods:["GET",'POST',"PUT","DELETE"]
 }
