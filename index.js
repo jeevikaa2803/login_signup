@@ -10,7 +10,7 @@ const app=express();
 
 //middleware setup
 app.use(cors({
-    origin:'*',
+    origin:'https://login-signup-5wlu.vercel.app',
     credentials:true,
     methods:["GET",'POST',"PUT","DELETE"]
 }
